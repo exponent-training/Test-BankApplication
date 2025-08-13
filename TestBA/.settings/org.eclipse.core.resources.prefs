@@ -1,0 +1,8 @@
+eclipse.preferences.version=1
+encoding//src/com/Controller/HomeController.java=UTF-8
+encoding//src/com/DAO/AccountDaoImpl.java=UTF-8
+encoding//src/com/DAO/UserDaoDbImpl.java=UTF-8
+encoding//src/com/Dashboards/AccountServiceDashboard.java=UTF-8
+encoding//src/com/Dashboards/CustomerDashboard.java=UTF-8
+encoding//src/com/Service/AccountServiceImpl.java=UTF-8
+encoding//src/com/Service/NotificationServiceImpl.java=UTF-8
